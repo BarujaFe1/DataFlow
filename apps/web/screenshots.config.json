@@ -1,0 +1,16 @@
+{
+    "routes":  [
+                   {
+                       "path":  "/",
+                       "name":  "home",
+                       "fullPage":  true
+                   }
+               ],
+    "baseUrl":  "https://dataflow-sand.vercel.app",
+    "viewport":  {
+                     "height":  900,
+                     "width":  1440
+                 },
+    "name":  "DataFlow",
+    "locale":  "pt-BR"
+}
